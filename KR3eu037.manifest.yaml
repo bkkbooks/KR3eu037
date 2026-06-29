@@ -1,0 +1,24 @@
+canonical_identifier: bkk:krp/KR3eu037/v1
+canonical_location: https://kanripo.org/bkk/KR3eu037/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 醫宗金鑑·正骨心法要旨
+  identifiers:
+    krp: KR3eu037
+  tags:
+    kr-categories: KR3eu
+    tls-dates: dat04210
+  source:
+    repository: tls-texts
+    path: data/tls/KR3eu037.xml
+  edition:
+    short: bkk
+assets:
+  parts:
+  - seq: 1
+    filename: KR3eu037_001.yaml
+    hash: sha256:2a9330f46d7980e15b6f923724931896a15ae8acb65c0fad0e0ffc6891863fdd
+table_of_contents: []
+hash: sha256:c86d554fb911eb00314d29db2d9d5f922cffea365d8513cd2e97a44c3f58a74a
