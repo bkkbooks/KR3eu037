@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR3eu037/v1
 canonical_location: https://kanripo.org/bkk/KR3eu037/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:80d2d927b8deb12efb4a2db45a88623d21d8eb0caa5df4e1fce34edd8ec300b3
 metadata:
   title: 醫宗金鑑·正骨心法要旨
   identifiers:
@@ -21,4 +21,4 @@ assets:
     filename: KR3eu037_001.yaml
     hash: sha256:2a9330f46d7980e15b6f923724931896a15ae8acb65c0fad0e0ffc6891863fdd
 table_of_contents: []
-hash: sha256:c86d554fb911eb00314d29db2d9d5f922cffea365d8513cd2e97a44c3f58a74a
+hash: sha256:3d75b676372f040400060ee9e83e74b412aeef3e7b026723c4e3128625017758
